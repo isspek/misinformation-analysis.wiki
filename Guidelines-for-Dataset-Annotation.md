@@ -35,3 +35,15 @@ per claim, per article, per source etc.
 
 ### topics
 topics coverage of dataset
+
+### time coverage
+time span in data
+
+### events 
+events presented in data
+
+### input size
+size of the input
+
+### publisher split
+whether publisher provides split (e.g train/test/dev)
