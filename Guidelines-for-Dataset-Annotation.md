@@ -15,3 +15,23 @@ Link to the publication, which is publicly available.
 ### link_to_data:
 Link to the data, which is publicly available. 
 
+### input_type:
+Input type of the dataset (e.g claims, full-articles, e.g)
+
+### source_input:
+Sources where datasets are collected. 
+
+### labels:
+data labels
+
+### annotator
+indicates the type of annotators (human, api etc.)
+
+### num of annotators [Optional]
+indicates number of person for annotation
+
+### annotation level
+per claim, per article, per source etc.
+
+### topics
+topics coverage of dataset
