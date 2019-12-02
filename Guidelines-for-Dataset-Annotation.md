@@ -47,3 +47,6 @@ size of the input
 
 ### publisher split
 whether publisher provides split (e.g train/test/dev)
+
+### language
+language of dataset (e.g en, de)
