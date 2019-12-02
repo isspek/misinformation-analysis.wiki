@@ -1,1 +1,0 @@
-We use the following schema for annotating detection methods.
